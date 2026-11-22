@@ -437,11 +437,19 @@ const cxx = process.env.CXX ?? 'clang++';
 // primes' trial-division loop into a shape 4% slower than generic tuning
 // (1538 against 1481 ms, one thread), which alone put both C++ columns behind
 // Rayon's 1484 ms; rustc's LLVM 22 with target-cpu=native does not do it.
+//
+// -falign-loops=32: clang aligns a loop to 16 bytes, so a loop's speed on
+// Haswell depends on where unrelated code before it lands. Haswell's uop cache
+// delivers one 32-byte window per cycle: primes' 59-byte trial-division loop
+// spans two windows at a 32-byte boundary and three at 16 past one, a cycle per
+// iteration. Unchanged emitted code ran 1596 or 1489 ms (one thread) by
+// placement alone; the C++ column had landed on a boundary.
 const cxxFlags = [
   '-std=gnu++20',
   '-O3',
   '-march=native',
   '-mtune=generic',
+  '-falign-loops=32',
   '-DNDEBUG',
   '-ffp-contract=off',
   '-pthread',

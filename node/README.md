@@ -60,7 +60,7 @@ Memory is proportional set size summed over the server's processes. GeaStack and
 
 These are Node runtime/compute and HTTP benchmarks. Layout, rendering, CSS feature stripping and device gesture benchmarks are documented separately in the [CSS suite](../css/README.md).
 
-You need Linux on x86-64, Node 24, Python 3, clang 18, GNU time, `timeout` (coreutils), `taskset` (util-linux), `ip` (iproute2) and `wrk`. The HTTP servers also need cargo and Drogon (on Ubuntu, `libdrogon-dev`). Use an idle machine. The lockfile pins `@geastack/compiler` 1.0.26, `@geastack/node-compat` 1.0.17, `scriptc` 0.2.3, `hono` 4.12.34 and `@hono/node-server` 2.1.1. Compute output goes to `node/dist/` from the repository root, which is gitignored.
+You need Linux on x86-64, Node 24, Python 3, clang 18, GNU time, `timeout` (coreutils), `taskset` (util-linux), `ip` (iproute2) and `wrk`. The HTTP servers also need cargo and Drogon (on Ubuntu, `libdrogon-dev`). Use an idle machine. The lockfile pins `@geastack/compiler` 1.0.29, `@geastack/node-compat` 1.0.18, `scriptc` 0.3.6, `hono` 4.12.34 and `@hono/node-server` 2.1.1. Compute output goes to `node/dist/` from the repository root, which is gitignored.
 
 All commands below start in `benchmarks/node/`. npm scripts execute from the repository root; direct commands execute from this directory.
 The current runners use the sibling workspace compiler and source node-compat
@@ -96,7 +96,7 @@ npm --prefix .. run compute -- --samples 5 --output node/dist/compute.json
 npm --prefix .. run compute:report -- node/dist/compute.json
 ```
 
-Each fixture runs in five fresh processes pinned to CPU 0, and the fastest inner workload time is reported. Every output is checked against Node. GeaStack and the C++ references build with the same flags, `-O3 -march=native -ffp-contract=off -mllvm -force-ordered-reductions=true` (the parallel suite's); scriptc uses its default release build, `-O2`.
+Each fixture runs in five fresh processes pinned to CPU 0, and the fastest inner workload time is reported. Every output is checked against Node. GeaStack and the C++ references build with the same flags, `-O3 -march=native -ffp-contract=off -mllvm -force-ordered-reductions=true`; scriptc uses its default release build, `-O2`. On the Haswell machine a fixture's time moves 5-8% with where unrelated code before it lands, and no alignment flag removes that (it only changes which fixtures win), so compare one fixture across compiler versions by emitting both and building them on the same machine.
 
 Every fixture has a **complete implementation parity** version: `fixtures/<fixture>.ts` and `native-cpp/src/<fixture>.cpp` do the same task the same way -- same algorithm, data layout, allocation pattern, timed work and result. An optimization that can be written in both languages is written in both (flat `Float64Array` matrices, a presized `Uint8Array` sieve, the compare-and-subtract reduction in `method_calls`). JSON.parse builds the whole typed result in both (C++ parses with simdjson and materializes the vectors, strings and records); JSON.stringify writes a fresh string and escapes string values in both; binary trees allocate and free every node. Fixtures whose languages each have their own way also have an **idiomatic** version under `fixtures/idiomatic/` and `native-cpp/src/idiomatic/` -- the previously published hand-optimized C++ (simdjson's lazy DOM, unescaped serializers, `reserve`, an arena, hand range reductions) and the nested `number[][]` / `boolean[]` TypeScript. A language without its own idiomatic file runs its parity source, measured once. The report has one section for each; `--variant parity` or `--variant idiomatic` runs one.
 
@@ -122,8 +122,8 @@ Run this after the compute benchmark. It checks outputs at several iteration cou
 `release-gate/perf-gate.mjs` is the `perf` lane of the compiler's `npm run release:check`. It runs after every other lane has finished, so nothing else is using the machine. It builds the HTTP servers (`bench/build-http.sh --no-scriptc`) and measures them with `bench/http-matrix.py`: GeaStack's raw `node:http` server and Hono app, Node, hyper, axum, the C++ epoll server and Drogon, at 1 and 4 workers, on `/` and `/json`. It then runs the nine parallel workloads (`parallel/bench.mjs --no-scriptc`) on GeaStack, Rayon and the C++ pool, at 1 thread and at every thread. The results are compared with this machine's baseline, `release-gate/baselines/<cpu>-<threads>t.json`.
 
 ```sh
-node node/release-gate/perf-gate.mjs --fix-loopback           # measure and compare
-node node/release-gate/perf-gate.mjs --fix-loopback --write   # take this machine's baseline (3 runs)
+node release-gate/perf-gate.mjs --fix-loopback           # measure and compare
+node release-gate/perf-gate.mjs --fix-loopback --write   # take this machine's baseline (3 runs)
 ```
 
 A baseline is three complete runs. Each metric records the median of those runs and how far apart they were. Its noise margin is 4%, or 1.5 times that spread when the spread is wider. A check fails in any of these cases:

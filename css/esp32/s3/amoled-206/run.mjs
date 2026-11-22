@@ -188,8 +188,12 @@ async function capture(cli, env, round, timeoutMs) {
     ),
   );
 
-  const board = ports.find((port) => port.serial?.toUpperCase() === '80:B5:4E:DA:73:88');
-  if (!board) throw new Error('The registered AMOLED 2.06 USB board is not connected');
+  // The unit is the one boards.json registers under the `amoled` alias.
+  const registered = JSON.parse(readFileSync(path.join(app, 'boards.json'), 'utf8'));
+  const serial = registered.amoled?.transports?.usbSerial?.serial?.toUpperCase();
+  if (!serial) throw new Error('boards.json has no transports.usbSerial.serial for the amoled alias');
+  const board = ports.find((port) => port.serial?.toUpperCase() === serial);
+  if (!board) throw new Error(`The AMOLED 2.06 registered in boards.json (${serial}) is not connected`);
   const device = await SerialDevice.open({ path: board.path });
 
   const destination = path.join(

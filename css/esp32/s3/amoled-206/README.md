@@ -6,9 +6,15 @@ root (`benchmarks/`) inside the geastack workspace.
 
 ## Run and prerequisites
 
-Node.js 20.19 or newer, ESP-IDF with its Xtensa toolchain, and the workspace Gea
+Node.js 22 or newer, ESP-IDF with its Xtensa toolchain, and the workspace Gea
 CLI/compiler and matching native packages must already be available. Connect the
-registered board with USB serial `80:B5:4E:DA:73:88` using its data port.
+board by its data port.
+
+The runner selects the board through the `amoled` alias in this directory's
+`boards.json` (it passes `--boards-config` to every `gea` command). Put your own
+unit's USB serial in that alias's `transports.usbSerial.serial`;
+`node ../cli/bin/gea.mjs boards discover` lists the serials of the connected
+boards.
 
 ```sh
 node css/esp32/s3/amoled-206/run.mjs

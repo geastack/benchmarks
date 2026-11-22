@@ -88,6 +88,14 @@ const cxx = process.env.CXX ?? 'clang++';
 // operation per statement, which clang's default never fuses; a hand-written
 // `c += a * b` it would). -force-ordered-reductions lets clang vectorize a
 // floating-point sum while keeping the sequential order and answer.
+//
+// No alignment flags: on the Haswell benchmark machine a fixture's time moves
+// 5-8% with where unrelated code before it lands (fibonacci's unchanged emitted
+// code ran 281 or 305 ms as a runtime header grew in front of it). Measured
+// 2026-10-23, -falign-functions=32 and -falign-loops=32 only move which
+// fixtures win the placement: fibonacci 281 / closure +5% with the first,
+// fibonacci 321 in both columns with both. Compare one fixture across compiler
+// versions by emitting both and building them here, not by its time alone.
 const flags = [
   '-std=gnu++20',
   '-O3',
