@@ -1,5 +1,5 @@
 {
-  "utc": "2026-10-20T02:11:47.340Z",
+  "utc": "2026-11-28T07:29:41.728Z",
   "fingerprint": {
     "cpu": "AMD Ryzen 9 9900X3D 12-Core Processor",
     "logicalCpus": 20,
@@ -60,1343 +60,1343 @@
   "runs": 3,
   "metrics": {
     "http/gea-raw/w1/": {
-      "value": 105882.96,
+      "value": 108865.88,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        105907.79,
-        103149.48,
-        105882.96
+        108299.45,
+        108865.88,
+        109968.29
       ],
-      "spread": 0.026050556199033324,
+      "spread": 0.015329320811993587,
       "margin": 0.04
     },
     "http/gea-raw/w1/json": {
-      "value": 105893.55,
+      "value": 110656.59,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        105893.55,
-        105335.4,
-        106826.8
+        110656.59,
+        111521.61,
+        110600.71
       ],
-      "spread": 0.014083955066196276,
+      "spread": 0.008322143308410229,
       "margin": 0.04
     },
     "http/gea-raw/w4/": {
-      "value": 408823.5,
+      "value": 411405.35,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        403913.86,
-        408823.5,
-        411014.75
+        413532.55,
+        411405.35,
+        410905.54
       ],
-      "spread": 0.017369084702811885,
+      "spread": 0.006385454151240399,
       "margin": 0.04
     },
     "http/gea-raw/w4/json": {
-      "value": 412495.06,
+      "value": 408416.18,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        409679.21,
-        413196.87,
-        412495.06
+        411235.7,
+        408416.18,
+        404168.74
       ],
-      "spread": 0.008527762732479691,
+      "spread": 0.017303330147204306,
       "margin": 0.04
     },
     "http/hono-gea/w1/": {
-      "value": 77824.72,
+      "value": 82549.52,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        77824.72,
-        77855.75,
-        76412.36
+        82813.64,
+        82549.52,
+        81811.46
       ],
-      "spread": 0.01854667771371358,
+      "spread": 0.012140349210994722,
       "margin": 0.04
     },
     "http/hono-gea/w1/json": {
-      "value": 67888.21,
+      "value": 72180.85,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        67888.21,
-        67990.93,
-        67719.92
+        72180.85,
+        73026.07,
+        71882.29
       ],
-      "spread": 0.003992003913492413,
+      "spread": 0.01584603118417161,
       "margin": 0.04
     },
     "http/hono-gea/w4/": {
-      "value": 338428.36,
+      "value": 350004.84,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        336251.9,
-        338428.36,
-        339542.63
+        348126.57,
+        351319.41,
+        350004.84
       ],
-      "spread": 0.009723564538149172,
+      "spread": 0.009122273851984353,
       "margin": 0.04
     },
     "http/hono-gea/w4/json": {
-      "value": 299469.35,
+      "value": 308937.21,
       "better": "higher",
       "unit": "rps",
       "role": "gated",
       "runs": [
-        294086.28,
-        299469.35,
-        300003.61
+        310204.95,
+        307464.06,
+        308937.21
       ],
-      "spread": 0.0197593843910903,
+      "spread": 0.008871996999001881,
       "margin": 0.04
     },
     "http/node-raw/w1/": {
-      "value": 46504.5,
+      "value": 48793.46,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        46504.5,
-        46806.33,
-        46344.04
+        49668.52,
+        48793.46,
+        48521.87
       ],
-      "spread": 0.009940758421228072,
+      "spread": 0.023500075624888955,
       "margin": 0.04
     },
     "http/node-raw/w1/json": {
-      "value": 46289.33,
+      "value": 48758.9,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        47441.06,
-        46070,
-        46289.33
+        48758.9,
+        49643.19,
+        47780.44
       ],
-      "spread": 0.029619352883267,
-      "margin": 0.0444290293249005
+      "spread": 0.0382032818623882,
+      "margin": 0.057304922793582305
     },
     "http/node-raw/w4/": {
-      "value": 211205.11,
+      "value": 216496.04,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        211424.06,
-        208547.52,
-        211205.11
+        216496.04,
+        217223.93,
+        215213.33
       ],
-      "spread": 0.01361965153210549,
+      "spread": 0.009287005896274157,
       "margin": 0.04
     },
     "http/node-raw/w4/json": {
-      "value": 210972.99,
+      "value": 218656.86,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        208103.98,
-        210972.99,
-        211162.81
+        218656.86,
+        219344.89,
+        214361.35
       ],
-      "spread": 0.014498680613096431,
+      "spread": 0.022791601416026958,
       "margin": 0.04
     },
     "http/hono-node/w1/": {
-      "value": 46850.93,
+      "value": 50378.99,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        46850.93,
-        47175.63,
-        46232.59
+        50683.88,
+        50378.99,
+        49824.41
       ],
-      "spread": 0.02012852252879507,
+      "spread": 0.017060087945391402,
       "margin": 0.04
     },
     "http/hono-node/w1/json": {
-      "value": 39527.51,
+      "value": 43463.49,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        39527.51,
-        39952.47,
-        39487.29
+        43015.77,
+        43541.33,
+        43463.49
       ],
-      "spread": 0.011768512613114266,
+      "spread": 0.01209198801108712,
       "margin": 0.04
     },
     "http/hono-node/w4/": {
-      "value": 218705.19,
+      "value": 221901.05,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        217970.58,
-        218705.19,
-        219439.5
+        227913.44,
+        221901.05,
+        220945.7
       ],
-      "spread": 0.006716438690823993,
-      "margin": 0.04
+      "spread": 0.03140021194131344,
+      "margin": 0.04710031791197016
     },
     "http/hono-node/w4/json": {
-      "value": 190927.63,
+      "value": 196334.77,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        191088.12,
-        190927.63,
-        189223.91
+        196899.93,
+        196334.77,
+        191300.6
       ],
-      "spread": 0.009763961350172271,
-      "margin": 0.04
+      "spread": 0.028519298950460927,
+      "margin": 0.04277894842569139
     },
     "http/rust-hyper/w1/": {
-      "value": 100262.04,
+      "value": 102594.98,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        100262.04,
-        99996.76,
-        100687.96
+        102406.67,
+        105283.85,
+        102594.98
       ],
-      "spread": 0.00689393513237923,
-      "margin": 0.04
+      "spread": 0.028044062194856,
+      "margin": 0.042066093292284
     },
     "http/rust-hyper/w1/json": {
-      "value": 100889.64,
+      "value": 104060.56,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        101172.28,
-        100889.64,
-        100643.19
+        104060.56,
+        105296.19,
+        103902.64
       ],
-      "spread": 0.00524424509791091,
+      "spread": 0.01339172112854287,
       "margin": 0.04
     },
     "http/rust-hyper/w4/": {
-      "value": 352127.38,
+      "value": 354555.01,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        349163.54,
-        352127.38,
-        355040.84
+        358381.01,
+        354555.01,
+        351965
       ],
-      "spread": 0.01669083500408303,
+      "spread": 0.01809595075246577,
       "margin": 0.04
     },
     "http/rust-hyper/w4/json": {
-      "value": 356536.42,
+      "value": 358497.77,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        356758.62,
-        356536.42,
-        354006.91
+        357939.54,
+        358497.77,
+        359752.89
       ],
-      "spread": 0.007717893167828468,
+      "spread": 0.005058190459594867,
       "margin": 0.04
     },
     "http/rust-axum/w1/": {
-      "value": 93289.03,
+      "value": 97097.89,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        93286.81,
-        93404.12,
-        93289.03
+        96152.81,
+        97224.94,
+        97097.89
       ],
-      "spread": 0.0012574897605859732,
+      "spread": 0.011041743543551818,
       "margin": 0.04
     },
     "http/rust-axum/w1/json": {
-      "value": 94533.11,
+      "value": 97929.6,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        94699.02,
-        94533.11,
-        94291.56
+        97832.37,
+        97929.6,
+        98106.99
       ],
-      "spread": 0.004310235852813965,
+      "spread": 0.002804259386334774,
       "margin": 0.04
     },
     "http/rust-axum/w4/": {
-      "value": 326464.59,
+      "value": 326499.83,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        327480.1,
-        325236.51,
-        326464.59
+        326499.83,
+        326619.11,
+        319438.94
       ],
-      "spread": 0.0068723839237816485,
+      "spread": 0.02199134376272105,
       "margin": 0.04
     },
     "http/rust-axum/w4/json": {
-      "value": 328868.34,
+      "value": 332387.45,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        323206.43,
-        328868.34,
-        330488.46
+        332352.08,
+        335707.86,
+        332387.45
       ],
-      "spread": 0.022142690901775546,
+      "spread": 0.010095988882853337,
       "margin": 0.04
     },
     "http/cpp-epoll/w1/": {
-      "value": 112746.04,
+      "value": 116416.1,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        113447.87,
-        112380.18,
-        112746.04
+        116312.78,
+        117681.12,
+        116416.1
       ],
-      "spread": 0.00946986696827669,
+      "spread": 0.011753872531376643,
       "margin": 0.04
     },
     "http/cpp-epoll/w1/json": {
-      "value": 113800.35,
+      "value": 116800.09,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        112076.44,
-        113800.35,
-        114614.15
+        116820.14,
+        116800.09,
+        116419.63
       ],
-      "spread": 0.022299667795397743,
+      "spread": 0.003429021330377355,
       "margin": 0.04
     },
     "http/cpp-epoll/w4/": {
-      "value": 410151.33,
+      "value": 415008.6,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        409650.33,
-        410983.83,
-        410151.33
+        416187.67,
+        414571.12,
+        415008.6
       ],
-      "spread": 0.0032512390000051933,
+      "spread": 0.0038952204845875203,
       "margin": 0.04
     },
     "http/cpp-epoll/w4/json": {
-      "value": 409506.1,
+      "value": 413404.5,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        412904.36,
-        409506.1,
-        406352.35
+        409332.41,
+        413458.6,
+        413404.5
       ],
-      "spread": 0.015999786083772647,
+      "spread": 0.009980999239243895,
       "margin": 0.04
     },
     "http/cpp-drogon/w1/": {
-      "value": 89163.92,
+      "value": 92587.03,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        87735.18,
-        89163.92,
-        90216.65
+        92216.03,
+        92587.03,
+        93385.48
       ],
-      "spread": 0.02783042737466008,
-      "margin": 0.04174564106199012
+      "spread": 0.012630818809070743,
+      "margin": 0.04
     },
     "http/cpp-drogon/w1/json": {
-      "value": 88865.48,
+      "value": 93056.49,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        88275.96,
-        89721.82,
-        88865.48
+        93056.49,
+        91950.62,
+        93844.54
       ],
-      "spread": 0.016270209759740233,
+      "spread": 0.020352368760093983,
       "margin": 0.04
     },
     "http/cpp-drogon/w4/": {
-      "value": 374581.98,
+      "value": 380967.61,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        368724.5,
-        374637.26,
-        374581.98
+        380967.61,
+        378375.61,
+        382047.42
       ],
-      "spread": 0.01578495580593602,
+      "spread": 0.009638115954267078,
       "margin": 0.04
     },
     "http/cpp-drogon/w4/json": {
-      "value": 370763.2,
+      "value": 375286.17,
       "better": "higher",
       "unit": "rps",
       "role": "control",
       "runs": [
-        372146.8,
-        370763.2,
-        369930.17
+        375286.17,
+        379152.17,
+        375005.18
       ],
-      "spread": 0.005978559900227435,
+      "spread": 0.011050207365755021,
       "margin": 0.04
     },
     "parallel/binary-trees:parity/node": {
-      "value": 672.418233,
+      "value": 648.745125,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        676.775097,
-        653.716193,
-        672.418233
+        643.089602,
+        657.954948,
+        648.745125
       ],
-      "spread": 0.034292502594884255,
-      "margin": 0.05143875389232638
-    },
-    "parallel/binary-trees:parity/gea@1": {
-      "value": 825.202339,
-      "better": "lower",
-      "unit": "ms",
-      "role": "gated",
-      "runs": [
-        825.202339,
-        802.964505,
-        830.528608
-      ],
-      "spread": 0.03340284157871241,
-      "margin": 0.050104262368068614
-    },
-    "parallel/binary-trees:parity/gea@20": {
-      "value": 72.799302,
-      "better": "lower",
-      "unit": "ms",
-      "role": "gated",
-      "runs": [
-        72.799302,
-        73.005493,
-        72.730302
-      ],
-      "spread": 0.0037801323974233523,
+      "spread": 0.02291400031715064,
       "margin": 0.04
     },
+    "parallel/binary-trees:parity/gea@1": {
+      "value": 770.079561,
+      "better": "lower",
+      "unit": "ms",
+      "role": "gated",
+      "runs": [
+        770.079561,
+        772.00368,
+        752.133621
+      ],
+      "spread": 0.025802605349241416,
+      "margin": 0.04
+    },
+    "parallel/binary-trees:parity/gea@20": {
+      "value": 67.215507,
+      "better": "lower",
+      "unit": "ms",
+      "role": "gated",
+      "runs": [
+        66.559128,
+        69.190946,
+        67.215507
+      ],
+      "spread": 0.03915492298525689,
+      "margin": 0.05873238447788534
+    },
     "parallel/binary-trees:parity/rust@1": {
-      "value": 1210.023257,
+      "value": 1183.930702,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        1210.023257,
-        1225.964043,
-        1203.701659
+        1183.930702,
+        1171.753666,
+        1190.570652
       ],
-      "spread": 0.018398310835111398,
+      "spread": 0.015893654897379324,
       "margin": 0.04
     },
     "parallel/binary-trees:parity/rust@20": {
-      "value": 127.100704,
+      "value": 122.857339,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        127.571923,
-        124.790466,
-        127.100704
+        122.592685,
+        122.857339,
+        123.055341
       ],
-      "spread": 0.02188388350704968,
+      "spread": 0.003765798639021439,
       "margin": 0.04
     },
     "parallel/binary-trees:parity/cpp@1": {
-      "value": 934.92473,
+      "value": 916.766524,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        910.574624,
-        934.92473,
-        939.700515
+        888.553479,
+        920.60554,
+        916.766524
       ],
-      "spread": 0.03115319347686955,
-      "margin": 0.04672979021530432
+      "spread": 0.034962076123975026,
+      "margin": 0.052443114185962536
     },
     "parallel/binary-trees:parity/cpp@20": {
-      "value": 116.909037,
+      "value": 108.630825,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        125.256021,
-        116.909037,
-        116.604634
+        109.831638,
+        107.163301,
+        108.630825
       ],
-      "spread": 0.07400101157278371,
-      "margin": 0.11100151735917557
+      "spread": 0.024563350227709252,
+      "margin": 0.04
     },
     "parallel/collatz:parity/node": {
-      "value": 3123.979229,
+      "value": 3141.5529899999997,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        3173.538631,
-        3117.09739,
-        3123.979229
+        3141.690662,
+        3140.0110210000003,
+        3141.5529899999997
       ],
-      "spread": 0.01806709867852325,
+      "spread": 0.0005346530857019603,
       "margin": 0.04
     },
     "parallel/collatz:parity/gea@1": {
-      "value": 287.772358,
+      "value": 286.764701,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        288.469353,
-        286.238968,
-        287.772358
+        286.845867,
+        286.764701,
+        286.606416
       ],
-      "spread": 0.007750518553974571,
+      "spread": 0.0008350086296010822,
       "margin": 0.04
     },
     "parallel/collatz:parity/gea@20": {
-      "value": 15.405334,
+      "value": 15.247944,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        15.405334,
-        15.288303,
-        16.032829
+        15.284548,
+        15.247944,
+        15.154458
       ],
-      "spread": 0.04832910471139403,
-      "margin": 0.07249365706709104
+      "spread": 0.00853164203646073,
+      "margin": 0.04
     },
     "parallel/collatz:parity/rust@1": {
-      "value": 285.349032,
+      "value": 282.054642,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        285.349032,
-        285.295201,
-        285.507669
+        280.963216,
+        282.983661,
+        282.054642
       ],
-      "spread": 0.0007445898747608199,
+      "spread": 0.007163310575828052,
       "margin": 0.04
     },
     "parallel/collatz:parity/rust@20": {
-      "value": 15.20795,
+      "value": 15.163722,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        16.904922,
-        15.203472,
-        15.20795
+        14.983677,
+        15.163722,
+        16.012237
       ],
-      "spread": 0.11187898434700268,
-      "margin": 0.16781847652050402
+      "spread": 0.06783031237317584,
+      "margin": 0.10174546855976377
     },
     "parallel/collatz:parity/cpp@1": {
-      "value": 284.442342,
+      "value": 283.200563,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        283.588831,
-        284.442342,
-        285.07134
+        283.200563,
+        283.394539,
+        281.574292
       ],
-      "spread": 0.005211984227017767,
+      "spread": 0.0064274130697967394,
       "margin": 0.04
     },
     "parallel/collatz:parity/cpp@20": {
-      "value": 15.528061,
+      "value": 15.379169,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        15.45167,
-        15.805409,
-        15.528061
+        15.279679,
+        15.396665,
+        15.379169
       ],
-      "spread": 0.022780629210562682,
+      "spread": 0.00760678291525379,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/node": {
-      "value": 617.8462450000001,
+      "value": 609.812714,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        618.7117860000001,
-        615.013543,
-        617.8462450000001
+        609.812714,
+        610.756461,
+        608.489019
       ],
-      "spread": 0.005985701183633555,
+      "spread": 0.0037182596360232,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/gea@1": {
-      "value": 614.743465,
+      "value": 611.542764,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        614.743465,
-        614.396735,
-        616.267336
+        611.542764,
+        611.585263,
+        610.477114
       ],
-      "spread": 0.003042896926118548,
+      "spread": 0.001812054798509603,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/gea@20": {
-      "value": 35.382392,
+      "value": 34.992337,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        35.278204,
-        35.382392,
-        35.600007
+        34.992337,
+        34.959114,
+        35.209161
       ],
-      "spread": 0.00909500409130043,
+      "spread": 0.007145764514099248,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/rust@1": {
-      "value": 616.014995,
+      "value": 610.0068,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        615.961017,
-        616.014995,
-        616.287337
+        610.0068,
+        609.646791,
+        610.394258
       ],
-      "spread": 0.0005297273648346981,
+      "spread": 0.00122534207815393,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/rust@20": {
-      "value": 35.837093,
+      "value": 35.36245,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        35.668969,
-        35.837093,
-        35.874758
+        35.36245,
+        36.674672,
+        35.357103
       ],
-      "spread": 0.0057423463448891595,
-      "margin": 0.04
+      "spread": 0.037258985166468916,
+      "margin": 0.055888477749703375
     },
     "parallel/mandelbrot:parity/cpp@1": {
-      "value": 619.243166,
+      "value": 617.404097,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        615.788679,
-        620.274785,
-        619.243166
+        619.081269,
+        616.394959,
+        617.404097
       ],
-      "spread": 0.007244498197659479,
+      "spread": 0.0043509753386039626,
       "margin": 0.04
     },
     "parallel/mandelbrot:parity/cpp@20": {
-      "value": 35.112288,
+      "value": 35.872248,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        35.10271,
-        35.112288,
-        35.257598
+        35.872248,
+        35.848682,
+        35.964533
       ],
-      "spread": 0.004411219229006088,
+      "spread": 0.0032295439081488947,
       "margin": 0.04
     },
     "parallel/matmul:parity/node": {
-      "value": 302.643543,
+      "value": 305.559084,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        302.643543,
-        301.835647,
-        305.44115400000004
+        311.434369,
+        305.559084,
+        298.247091
       ],
-      "spread": 0.011913378241147689,
-      "margin": 0.04
+      "spread": 0.04315786599229363,
+      "margin": 0.06473679898844045
     },
     "parallel/matmul:parity/gea@1": {
-      "value": 200.405871,
+      "value": 199.157238,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        199.896323,
-        200.405871,
-        200.413626
+        199.028799,
+        199.157238,
+        199.751423
       ],
-      "spread": 0.0025812766732766943,
+      "spread": 0.0036284094279314927,
       "margin": 0.04
     },
     "parallel/matmul:parity/gea@20": {
-      "value": 15.926686,
+      "value": 14.899966,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        15.667963,
-        16.471301,
-        15.926686
+        15.529717,
+        14.766577,
+        14.899966
       ],
-      "spread": 0.050439746222158216,
-      "margin": 0.07565961933323732
+      "spread": 0.05121756653672901,
+      "margin": 0.07682634980509351
     },
     "parallel/matmul:parity/rust@1": {
-      "value": 213.762831,
+      "value": 214.468773,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        214.767376,
-        213.222789,
-        213.762831
+        213.677097,
+        214.524377,
+        214.468773
       ],
-      "spread": 0.007225704266613156,
+      "spread": 0.003950598439801694,
       "margin": 0.04
     },
     "parallel/matmul:parity/rust@20": {
-      "value": 16.608352,
+      "value": 15.894368,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        16.608352,
-        17.023421,
-        16.280244
+        15.748987,
+        16.397709,
+        15.894368
       ],
-      "spread": 0.04474718503076038,
-      "margin": 0.06712077754614057
+      "spread": 0.04081458287614829,
+      "margin": 0.061221874314222435
     },
     "parallel/matmul:parity/cpp@1": {
-      "value": 199.077417,
+      "value": 197.222122,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        199.077417,
-        198.431877,
-        200.484851
+        196.943719,
+        197.304935,
+        197.222122
       ],
-      "spread": 0.01031244041105881,
+      "spread": 0.00183151867719998,
       "margin": 0.04
     },
     "parallel/matmul:parity/cpp@20": {
-      "value": 15.90376,
+      "value": 15.782911,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        15.90376,
-        15.818882,
-        16.436509
+        15.782911,
+        15.399296,
+        15.922774
       ],
-      "spread": 0.03883528171954309,
-      "margin": 0.05825292257931464
+      "spread": 0.033167392251023955,
+      "margin": 0.04975108837653593
     },
     "parallel/nqueens:parity/node": {
-      "value": 44.537118,
+      "value": 41.83977,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        45.736076,
-        44.408978,
-        44.537118
+        41.720172,
+        41.83977,
+        42.968886
       ],
-      "spread": 0.029797572442832952,
-      "margin": 0.044696358664249425
+      "spread": 0.029845144942240352,
+      "margin": 0.044767717413360525
     },
     "parallel/nqueens:parity/gea@1": {
-      "value": 26.787209,
+      "value": 26.616335,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        27.058431,
-        26.787209,
-        26.226826
+        26.616335,
+        27.235326,
+        25.441345
       ],
-      "spread": 0.031044854281011496,
-      "margin": 0.04656728142151724
+      "spread": 0.06740150362549924,
+      "margin": 0.10110225543824886
     },
     "parallel/nqueens:parity/gea@20": {
-      "value": 1.565027,
+      "value": 1.560495,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        1.537237,
-        1.568383,
-        1.565027
+        1.554509,
+        1.560495,
+        1.584749
       ],
-      "spread": 0.019901254099769602,
+      "spread": 0.01937846644814629,
       "margin": 0.04
     },
     "parallel/nqueens:parity/rust@1": {
-      "value": 27.33279,
+      "value": 26.969186,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        27.382457,
-        27.33279,
-        27.136614
+        27.645973,
+        26.739003,
+        26.969186
       ],
-      "spread": 0.008994434889376355,
-      "margin": 0.04
+      "spread": 0.03362986187273139,
+      "margin": 0.05044479280909708
     },
     "parallel/nqueens:parity/rust@20": {
-      "value": 1.58612,
+      "value": 1.644856,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        1.562949,
-        1.58612,
-        1.607768
+        1.644856,
+        1.587735,
+        1.672739
       ],
-      "spread": 0.028257004514160446,
-      "margin": 0.04238550677124067
+      "spread": 0.051678687982413096,
+      "margin": 0.07751803197361964
     },
     "parallel/nqueens:parity/cpp@1": {
-      "value": 27.428217,
+      "value": 27.443904,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        26.134204,
-        27.428217,
-        27.728824
+        25.730615,
+        28.422911,
+        27.443904
       ],
-      "spread": 0.058137938751177266,
-      "margin": 0.0872069081267659
+      "spread": 0.09810178610156918,
+      "margin": 0.14715267915235378
     },
     "parallel/nqueens:parity/cpp@20": {
-      "value": 1.555324,
+      "value": 1.560714,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        1.549577,
-        1.588438,
-        1.555324
+        1.560714,
+        1.556703,
+        1.56427
       ],
-      "spread": 0.024985790741993332,
+      "spread": 0.004848421940214608,
       "margin": 0.04
     },
     "parallel/primes:parity/node": {
-      "value": 642.6887,
+      "value": 657.036655,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        642.6887,
-        630.243822,
-        651.1619569999999
+        657.036655,
+        659.14777,
+        646.390097
       ],
-      "spread": 0.03254784937093167,
-      "margin": 0.04882177405639751
+      "spread": 0.019416988234849802,
+      "margin": 0.04
     },
     "parallel/primes:parity/gea@1": {
-      "value": 531.061266,
+      "value": 537.375504,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        528.705744,
-        531.297241,
-        531.061266
+        536.774522,
+        537.375504,
+        546.53208
       ],
-      "spread": 0.00487984563347914,
+      "spread": 0.018157801997613767,
       "margin": 0.04
     },
     "parallel/primes:parity/gea@20": {
-      "value": 43.682052,
+      "value": 43.372448,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        43.682052,
-        43.502442,
-        43.788703
+        43.372448,
+        43.285653,
+        43.732885
       ],
-      "spread": 0.006553286461908798,
+      "spread": 0.010311430888106654,
       "margin": 0.04
     },
     "parallel/primes:parity/rust@1": {
-      "value": 525.218375,
+      "value": 523.495822,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        528.239112,
-        525.218375,
-        525.052646
+        523.495822,
+        522.780766,
+        527.01665
       ],
-      "spread": 0.006066935491356325,
+      "spread": 0.008091533536632611,
       "margin": 0.04
     },
     "parallel/primes:parity/rust@20": {
-      "value": 43.38507,
+      "value": 43.309917,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        43.38507,
-        43.276889,
-        43.851687
+        42.739981,
+        43.309917,
+        43.393204
       ],
-      "spread": 0.01324875124092231,
+      "spread": 0.015082527172702663,
       "margin": 0.04
     },
     "parallel/primes:parity/cpp@1": {
-      "value": 516.606389,
+      "value": 531.812259,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        517.29094,
-        514.923829,
-        516.606389
+        531.812259,
+        530.449531,
+        533.51701
       ],
-      "spread": 0.004582039731607002,
+      "spread": 0.005767973468246147,
       "margin": 0.04
     },
     "parallel/primes:parity/cpp@20": {
-      "value": 43.178445,
+      "value": 44.276093,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        43.178445,
-        43.086548,
-        43.290293
+        44.510616,
+        44.276093,
+        44.24631
       ],
-      "spread": 0.004718673866092163,
+      "spread": 0.005969496902086589,
       "margin": 0.04
     },
     "parallel/sort:parity/node": {
-      "value": 836.088323,
+      "value": 843.9628349999999,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        832.9572099999999,
-        850.8122599999999,
-        836.088323
+        850.116358,
+        843.9628349999999,
+        836.358158
       ],
-      "spread": 0.02135545911696701,
+      "spread": 0.016301902677977508,
       "margin": 0.04
     },
     "parallel/sort:parity/gea@1": {
-      "value": 91.136864,
+      "value": 89.391845,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        99.390618,
-        91.136864,
-        89.891459
+        89.232731,
+        89.391845,
+        89.939492
       ],
-      "spread": 0.10422960131698196,
-      "margin": 0.15634440197547295
-    },
-    "parallel/sort:parity/gea@20": {
-      "value": 23.39646,
-      "better": "lower",
-      "unit": "ms",
-      "role": "gated",
-      "runs": [
-        23.39646,
-        23.406937,
-        22.131854
-      ],
-      "spread": 0.05449897121188413,
-      "margin": 0.08174845681782619
-    },
-    "parallel/sort:parity/rust@1": {
-      "value": 94.800579,
-      "better": "lower",
-      "unit": "ms",
-      "role": "control",
-      "runs": [
-        94.800579,
-        96.617313,
-        92.611641
-      ],
-      "spread": 0.04225366598235639,
-      "margin": 0.0633804989735346
-    },
-    "parallel/sort:parity/rust@20": {
-      "value": 36.859045,
-      "better": "lower",
-      "unit": "ms",
-      "role": "control",
-      "runs": [
-        36.065539,
-        36.915289,
-        36.859045
-      ],
-      "spread": 0.023054042772947595,
+      "spread": 0.007906325235819892,
       "margin": 0.04
     },
-    "parallel/sort:parity/cpp@1": {
-      "value": 142.468983,
+    "parallel/sort:parity/gea@20": {
+      "value": 22.889565,
+      "better": "lower",
+      "unit": "ms",
+      "role": "gated",
+      "runs": [
+        22.747932,
+        25.983726,
+        22.889565
+      ],
+      "spread": 0.14136546500556046,
+      "margin": 0.2120481975083407
+    },
+    "parallel/sort:parity/rust@1": {
+      "value": 94.437858,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        142.409182,
-        144.576896,
-        142.468983
+        95.839111,
+        94.123941,
+        94.437858
       ],
-      "spread": 0.015215339889104267,
+      "spread": 0.01816189011826169,
+      "margin": 0.04
+    },
+    "parallel/sort:parity/rust@20": {
+      "value": 36.636741,
+      "better": "lower",
+      "unit": "ms",
+      "role": "control",
+      "runs": [
+        36.636741,
+        36.380699,
+        40.529169
+      ],
+      "spread": 0.1132325061336652,
+      "margin": 0.1698487592004978
+    },
+    "parallel/sort:parity/cpp@1": {
+      "value": 141.552894,
+      "better": "lower",
+      "unit": "ms",
+      "role": "control",
+      "runs": [
+        141.552894,
+        141.006898,
+        142.001981
+      ],
+      "spread": 0.0070297609033694065,
       "margin": 0.04
     },
     "parallel/sort:parity/cpp@20": {
-      "value": 42.467806,
+      "value": 41.932065,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        42.848492,
-        41.433752,
-        42.467806
+        45.38617,
+        41.837789,
+        41.932065
       ],
-      "spread": 0.033313234971451125,
-      "margin": 0.04996985245717669
+      "spread": 0.08462213821332193,
+      "margin": 0.1269332073199829
     },
     "parallel/sort:idiomatic/rust@1": {
-      "value": 101.276451,
+      "value": 98.852346,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        101.856035,
-        100.850942,
-        101.276451
+        98.852346,
+        99.095321,
+        98.750379
       ],
-      "spread": 0.009924251788799375,
+      "spread": 0.003489467007692495,
       "margin": 0.04
     },
     "parallel/sort:idiomatic/rust@20": {
-      "value": 24.697072,
+      "value": 24.348603,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        25.663775,
-        24.427145,
-        24.697072
+        24.348603,
+        24.014168,
+        24.537824
       ],
-      "spread": 0.050071927554813045,
-      "margin": 0.07510789133221957
+      "spread": 0.021506613746998093,
+      "margin": 0.04
     },
     "parallel/sort:idiomatic/cpp@1": {
-      "value": 105.577282,
+      "value": 103.947015,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        105.577282,
-        107.125693,
-        103.65595
+        102.459895,
+        104.1074,
+        103.947015
       ],
-      "spread": 0.03286448499403493,
-      "margin": 0.04929672749105239
+      "spread": 0.01584946907806824,
+      "margin": 0.04
     },
     "parallel/sort:idiomatic/cpp@20": {
-      "value": 41.678829,
+      "value": 41.228743,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        42.749895,
-        40.071231,
-        41.678829
+        41.228743,
+        41.365681,
+        40.601779
       ],
-      "spread": 0.06426917608457773,
-      "margin": 0.0964037641268666
+      "spread": 0.018528384433161148,
+      "margin": 0.04
     },
     "parallel/spectral-norm:parity/node": {
-      "value": 442.208964,
+      "value": 450.300845,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        440.872424,
-        443.434321,
-        442.208964
+        451.774249,
+        444.302573,
+        450.300845
       ],
-      "spread": 0.005793408113726043,
+      "spread": 0.016592631532814473,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/gea@1": {
-      "value": 151.087927,
+      "value": 150.851137,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        150.541965,
-        151.46315,
-        151.087927
+        150.158278,
+        150.851137,
+        152.622738
       ],
-      "spread": 0.0060970126355629215,
+      "spread": 0.01633703297841237,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/gea@20": {
-      "value": 9.640797,
+      "value": 9.369517,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        9.455693,
-        9.683909,
-        9.640797
+        9.369517,
+        9.357747,
+        9.560143
       ],
-      "spread": 0.023671901814756577,
+      "spread": 0.021601540399574518,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/rust@1": {
-      "value": 160.106717,
+      "value": 160.242668,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        160.059243,
-        160.170206,
-        160.106717
+        160.242668,
+        160.19347,
+        163.458561
       ],
-      "spread": 0.0006930564943130908,
+      "spread": 0.020375915108952206,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/rust@20": {
-      "value": 13.070564,
+      "value": 12.882423,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        13.050092,
-        13.097232,
-        13.070564
+        12.920149,
+        12.64711,
+        12.882423
       ],
-      "spread": 0.003606577344328877,
+      "spread": 0.021194692954889054,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/cpp@1": {
-      "value": 150.69187,
+      "value": 148.410714,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        150.86366,
-        150.511979,
-        150.69187
+        148.410714,
+        147.05338,
+        149.498061
       ],
-      "spread": 0.0023337755381230155,
+      "spread": 0.016472402390032316,
       "margin": 0.04
     },
     "parallel/spectral-norm:parity/cpp@20": {
-      "value": 10.029031,
+      "value": 9.778942,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        10.004085,
-        10.126791,
-        10.029031
+        9.730545,
+        9.778942,
+        9.838618
       ],
-      "spread": 0.012235080338270055,
+      "spread": 0.01105160456008441,
       "margin": 0.04
     },
     "parallel/strings:parity/node": {
-      "value": 556.454323,
+      "value": 544.746312,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        547.3056250000001,
-        560.8023039999999,
-        556.454323
+        560.579493,
+        531.368475,
+        544.746312
       ],
-      "spread": 0.02425478326277619,
-      "margin": 0.04
+      "spread": 0.05362315881084839,
+      "margin": 0.08043473821627259
     },
     "parallel/strings:parity/gea@1": {
-      "value": 134.232133,
+      "value": 146.274323,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        136.050281,
-        134.232133,
-        130.666252
+        146.544747,
+        141.388777,
+        146.274323
       ],
-      "spread": 0.04010983718779189,
-      "margin": 0.06016475578168783
+      "spread": 0.03524863348709531,
+      "margin": 0.052872950230642965
     },
     "parallel/strings:parity/gea@20": {
-      "value": 7.838832,
+      "value": 8.261808,
       "better": "lower",
       "unit": "ms",
       "role": "gated",
       "runs": [
-        7.838832,
-        7.925808,
-        7.831446
+        8.261808,
+        8.370648,
+        8.141318
       ],
-      "spread": 0.012037762768739052,
-      "margin": 0.04
+      "spread": 0.0277578467086138,
+      "margin": 0.0416367700629207
     },
     "parallel/strings:parity/rust@1": {
-      "value": 284.92396,
+      "value": 280.73857,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        284.92396,
-        287.684488,
-        280.681142
+        281.339943,
+        280.73857,
+        280.620089
       ],
-      "spread": 0.024579701896604148,
+      "spread": 0.002564143573147067,
       "margin": 0.04
     },
     "parallel/strings:parity/rust@20": {
-      "value": 18.320257,
+      "value": 18.168668,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        18.320257,
-        18.133431,
-        18.920675
+        18.168668,
+        18.757024,
+        17.999304
       ],
-      "spread": 0.04297123124419038,
-      "margin": 0.06445684686628557
+      "spread": 0.04170476338716755,
+      "margin": 0.06255714508075132
     },
     "parallel/strings:parity/cpp@1": {
-      "value": 219.882107,
+      "value": 219.120973,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        220.13837,
-        216.888703,
-        219.882107
+        219.120973,
+        210.924787,
+        219.964501
       ],
-      "spread": 0.014779133438083784,
-      "margin": 0.04
+      "spread": 0.041254444411398285,
+      "margin": 0.06188166661709743
     },
     "parallel/strings:parity/cpp@20": {
-      "value": 12.768109,
+      "value": 12.743878,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        12.480216,
-        12.768109,
-        13.14347
+        12.572638,
+        12.743878,
+        12.922897
       ],
-      "spread": 0.05194614175051295,
-      "margin": 0.07791921262576942
+      "spread": 0.02748449098461247,
+      "margin": 0.041226736476918706
     },
     "parallel/strings:idiomatic/rust@1": {
-      "value": 140.476031,
+      "value": 134.419088,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        140.476031,
-        147.904903,
-        138.309792
+        125.641735,
+        134.419088,
+        144.481839
       ],
-      "spread": 0.06830425754269781,
-      "margin": 0.10245638631404672
+      "spread": 0.14015943926059082,
+      "margin": 0.21023915889088624
     },
     "parallel/strings:idiomatic/rust@20": {
-      "value": 8.220618,
+      "value": 8.020238,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        8.220618,
-        8.883588,
-        7.983328
+        8.020238,
+        9.1338,
+        7.882438
       ],
-      "spread": 0.10951244784759484,
-      "margin": 0.16426867177139226
+      "spread": 0.1560255443791071,
+      "margin": 0.23403831656866064
     },
     "parallel/strings:idiomatic/cpp@1": {
-      "value": 141.191171,
+      "value": 141.785683,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        141.191171,
-        140.446274,
-        141.241039
+        141.785683,
+        138.081075,
+        144.013554
       ],
-      "spread": 0.005628999280698737,
-      "margin": 0.04
+      "spread": 0.04184117094530624,
+      "margin": 0.06276175641795936
     },
     "parallel/strings:idiomatic/cpp@20": {
-      "value": 8.241018,
+      "value": 8.219566,
       "better": "lower",
       "unit": "ms",
       "role": "control",
       "runs": [
-        8.111577,
-        8.241018,
-        8.419732
+        8.115232,
+        8.244205,
+        8.219566
       ],
-      "spread": 0.0373928318079149,
-      "margin": 0.056089247711872355
+      "spread": 0.01569097443830957,
+      "margin": 0.04
     }
   }
 }
