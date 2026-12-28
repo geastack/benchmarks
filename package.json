@@ -5,6 +5,8 @@
   "type": "module",
   "license": "Apache-2.0",
   "scripts": {
+    "ci:test": "npm run test:harness",
+    "ci:benchmark": "node scripts/performance.mjs",
     "compute": "node node/compute/bench-npm.mjs",
     "compute:verify": "node node/compute/bench-npm.mjs --verify-only",
     "compute:report": "node node/compute/render-npm.mjs",
