@@ -13,14 +13,14 @@ export { assertCompilerInputs, assertRuntimeInputs };
 /** Benchmark emission always uses the workspace's single compiler build. */
 export function benchmarkCompilerInputs(env = process.env) {
   const canonical = realpathSync(fileURLToPath(new URL('../../../compiler/', import.meta.url)));
-  const selected = compilerRoot({ ...env, GEA_COMPILER_DIR: env.GEA_COMPILER_DIR || canonical });
+  const selected = realpathSync(env.GEA_COMPILER_DIR || canonical);
 
   if (selected !== canonical)
     throw new Error(
       'Benchmarks must use the shared workspace compiler/dist; private or registry compiler copies are refused',
     );
 
-  return compilerInputs(selected);
+  return compilerInputs(compilerRoot({ ...env, GEA_COMPILER_DIR: selected }));
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import { rowKey } from '../bench/validate-results.mjs';
 
-const r = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const r = JSON.parse(fs.readFileSync(process.argv[2] === '-' ? 0 : process.argv[2], 'utf8'));
 const names = ['cpp', 'gea', 'scriptc', 'node'];
 const variantOf = (row) => row.variant ?? 'parity';
 const parityRows = r.rows.filter((row) => variantOf(row) === 'parity');
@@ -32,9 +32,7 @@ const cell = (row, n) =>
         : (row.runtimes[n]?.state ?? 'missing');
 
 const ratio = (row, a, b) =>
-  valid(row, a) && valid(row, b)
-    ? fmt(row.runtimes[a].bestMs / row.runtimes[b].bestMs) + '×'
-    : '—';
+  valid(row, a) && valid(row, b) ? fmt(row.runtimes[a].bestMs / row.runtimes[b].bestMs) + '×' : '—';
 
 // Which languages run their own idiomatic source in this row; the others run
 // their parity source, measured once in the parity row.
@@ -95,9 +93,7 @@ for (const [label, pred] of groups) out += meanRow(label, parityRows.filter(pred
 out += `\n## Idiomatic implementation\n\nOnly fixtures whose languages each have their own way of doing the task: each language as its authors would write it, the hand-written C++ references as previously published (simdjson's lazy DOM without materializing, hand-rolled serializers that skip escaping, reserve(), an arena for binary trees, hand range reductions in place of \`%\`). A fixture whose idiomatic code is the same as its parity code appears only in the section above. Sources: \`fixtures/idiomatic/<fixture>.ts\` and \`native-cpp/src/idiomatic/<fixture>.cpp\`; a language without one runs its parity source, and that measurement is the parity row's (the "own idiomatic source" column names the languages that differ).\n\n### Workload time\n\nLower is better; milliseconds.\n\n`;
 out += idiomaticRows.length ? timeTable(idiomaticRows, true) : 'No idiomatic rows were recorded.\n';
 
-const suiteRows = parityRows.map(
-  (row) => idiomaticRows.find((x) => x.fx === row.fx) ?? row,
-);
+const suiteRows = parityRows.map((row) => idiomaticRows.find((x) => x.fx === row.fx) ?? row);
 
 out += `\n### Geometric means\n\nOver idiomatic fixtures that completed and matched on all four runtimes. The last row is the whole suite with each fixture's idiomatic row where it has one and its parity row otherwise, the shape of the previously published suite.\n\n${meanHeader}`;
 for (const [label, pred] of groups) out += meanRow(label, idiomaticRows.filter(pred));

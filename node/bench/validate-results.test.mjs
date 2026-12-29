@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { realpathSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { benchmarkFailures, verificationFailures } from './validate-results.mjs';
@@ -96,16 +97,20 @@ test('compiler selection names the shared build and authenticates all JavaScript
   assert.match(inputs.runtimeHash, /^[a-f0-9]{64}$/);
   assertCompilerInputs(inputs);
   assert.throws(() => assertCompilerInputs({ ...inputs, runtimeHash: 'changed' }), /changed/);
-  assert.throws(
-    () =>
-      benchmarkCompilerInputs({
-        GEA_COMPILER_DIR: new URL(
-          '../../../benchmarks/node_modules/@geastack/compiler/',
-          import.meta.url,
-        ).pathname,
-      }),
-    /private or registry/,
+  // The release suite links dependencies to the candidate. A link to
+  // the shared compiler must be accepted, a separate install must fail.
+  const installed = fileURLToPath(
+    new URL('../../node_modules/@geastack/compiler/', import.meta.url),
   );
+  const selectInstalled = () => benchmarkCompilerInputs({ GEA_COMPILER_DIR: installed });
+  if (realpathSync(installed) === inputs.compilerRoot) {
+    assert.deepEqual(selectInstalled(), inputs);
+  } else {
+    assert.throws(selectInstalled, /private or registry/);
+  }
+  // Exercise rejection independently of how node_modules was installed.
+  const other = fileURLToPath(new URL('../../../node-compat/', import.meta.url));
+  assert.throws(() => benchmarkCompilerInputs({ GEA_COMPILER_DIR: other }), /private or registry/);
 });
 
 test('compute reports use recorded machine, samples and compiler provenance', () => {
@@ -133,7 +138,7 @@ test('compute reports use recorded machine, samples and compiler provenance', ()
 
   const rendered = spawnSync(
     process.execPath,
-    [fileURLToPath(new URL('../compute/render-npm.mjs', import.meta.url)), '/dev/stdin'],
+    [fileURLToPath(new URL('../compute/render-npm.mjs', import.meta.url)), '-'],
     { input: JSON.stringify(data), encoding: 'utf8' },
   );
 

@@ -4,8 +4,8 @@ import { test } from 'node:test';
 import { assertProvenance, names, parseLog } from './run.mjs';
 import { catalog, parseResultLine, fault } from '../../../shared/results.mjs';
 
-function validLog() {
-  const rows = names.map((name) => ({
+function validLog(cases = catalog.cases) {
+  const rows = cases.map(({ name, checks }) => ({
     name,
     ok: true,
     samples: 240,
@@ -19,9 +19,7 @@ function validLog() {
     fps: 59.9,
     internal_min_bytes: 100000,
     psram_min_bytes: 1000000,
-    checks: Object.fromEntries(
-      catalog.cases.find((item) => item.name === name).checks.map((check) => [check, true]),
-    ),
+    checks: Object.fromEntries(checks.map((check) => [check, true])),
     observations: { scroll_min: 0, scroll_max: 200 },
     over_16ms: 0,
     node_bytes: 664,
@@ -32,7 +30,7 @@ function validLog() {
 
   return (
     rows.map((row) => 'CSS_BENCH RESULT ' + JSON.stringify(row)).join('\n') +
-    `\nCSS_BENCH DONE cases=${names.length} ok=true\n`
+    `\nCSS_BENCH DONE cases=${rows.length} ok=true\n`
   );
 }
 
@@ -94,17 +92,25 @@ test('saved images cannot be relabeled after fixture or compiler helper changes'
 });
 
 test('rejects duplicate cases and missing momentum after release', () => {
+  const cases = [
+    { name: 'flex-layout-16', checks: ['layout changed'] },
+    { name: 'flex-layout-96', checks: ['layout changed'] },
+    { name: 'momentum-flick', checks: ['scroll moved', 'momentum continued after release'] },
+  ];
+  const log = validLog(cases);
+  assert.equal(parseLog(log, { cases }).length, 3);
   assert.throws(
-    () => parseLog(validLog().replace('"flex-layout-16"', '"flex-layout-96"')),
+    () => parseLog(log.replace('"flex-layout-16"', '"flex-layout-96"'), { cases }),
     /duplicate/,
   );
   assert.throws(
     () =>
       parseLog(
-        validLog().replaceAll(
+        log.replaceAll(
           '"momentum continued after release":true',
           '"momentum continued after release":false',
         ),
+        { cases },
       ),
     /fixture checks/,
   );
