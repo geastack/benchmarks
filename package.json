@@ -24,8 +24,8 @@
     "css:typecheck": "tsc -p css/tsconfig.json"
   },
   "dependencies": {
-    "@geastack/compiler": "1.0.101",
-    "@geastack/node-compat": "1.0.25",
+    "@geastack/compiler": "1.0.107",
+    "@geastack/node-compat": "1.0.26",
     "@hono/node-server": "2.1.1",
     "hono": "4.12.34",
     "hono-island": "file:node/apps/hono-hello/scriptc/hono-island",
